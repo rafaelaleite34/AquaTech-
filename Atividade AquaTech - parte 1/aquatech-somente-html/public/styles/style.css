@@ -1,0 +1,195 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.header {
+    background-color: #000;
+    border-bottom: 2px solid #00bcd4;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titulo {
+    color: #00bcd4;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.banner {
+    height: 280px;
+    background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.banner p {
+    font-size: 28px;
+    width: 300px;
+}
+
+.banner span {
+    font-weight: bold;
+}
+
+
+.social {
+    background-color: #e5e5e5;
+    padding: 40px 0;
+}
+
+.boxes {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.box {
+    width: 30%;
+}
+
+.box img {
+    width: 80px;
+}
+
+.box h4 {
+    color: #e91e63;
+}
+
+.footer {
+    background-color: #00bcd4;
+    text-align: center;
+    padding: 15px;
+    color: white;
+}
+
+.version {
+    display: block;
+    margin-top: 5px;
+}
+
+
+.login {
+    background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+    background-size: cover;
+    height: 500px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-login {
+    background-color: #e5e5e5;
+    width: 350px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card-login h2 {
+    color: #e91e63;
+    margin-bottom: 15px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.campo span {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #3f96a1;
+    border-radius: 5px;
+}
+
+.botao {
+    background-color: #a01141;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login {
+    background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+    background-size: cover;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-cadastro {
+    background-color: hsl(0, 0%, 90%);
+    width: 400px;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card-cadastro h2 {
+    color: #e91e63;
+    margin-bottom: 15px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.campo span {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #3fadbc;
+    border-radius: 5px;
+}
+
+.botao {
+    background-color: #b40b44;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+}
